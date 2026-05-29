@@ -1,0 +1,17 @@
+
+streamlit>=1.20.0
+numpy>=1.25
+scipy>=1.10
+librosa>=0.10
+sounddevice>=0.4
+soundfile>=0.12
+nltk>=3.8
+spacy>=3.5
+faster-whisper>=0.3.0
+whisper>=20240314
+transformers>=4.30
+torch>=2.0
+pydub>=0.25
+python-dotenv>=1.0
+pytest>=7.0
+

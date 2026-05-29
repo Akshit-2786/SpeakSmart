@@ -1,0 +1,11 @@
+__pycache__
+.venv
+venv
+*.pyc
+.git
+.github
+env/
+env\
+*.log
+data/samples/*.wav
+data/samples/*.wav
